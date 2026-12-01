@@ -1,0 +1,40 @@
+=== TASK 1: INVENTORY & LOW-STOCK ALERTS ===
+Low-stock items (stock <= reorderLevel):
+  [ALERT] [SKU-104] Ergonomic Chair  | Category: Furniture  | Stock:  4 | Reorder At:  5
+  [ALERT] [SKU-102] USB-C Hub        | Category: Electronics | Stock:  7 | Reorder At: 10
+  [ALERT] [SKU-101] Wireless Mouse   | Category: Electronics | Stock:  6 | Reorder At: 10
+
+=== TASK 2: SORTING PRODUCTS ===
+Default Order (Comparable: Category Asc, Stock Desc, Name Asc):
+  [SKU-102] USB-C Hub        | Category: Electronics | Stock:  7 | Reorder At: 10
+  [SKU-101] Wireless Mouse   | Category: Electronics | Stock:  6 | Reorder At: 10
+  [SKU-105] Standing Desk    | Category: Furniture  | Stock: 12 | Reorder At:  4
+  [SKU-104] Ergonomic Chair  | Category: Furniture  | Stock:  4 | Reorder At:  5
+  [SKU-103] Desk Lamp        | Category: Home       | Stock: 18 | Reorder At:  8
+
+Alternative Order (Comparator: Lowest Stock First, then Name):
+  [SKU-104] Ergonomic Chair  | Category: Furniture  | Stock:  4 | Reorder At:  5
+  [SKU-101] Wireless Mouse   | Category: Electronics | Stock:  6 | Reorder At: 10
+  [SKU-102] USB-C Hub        | Category: Electronics | Stock:  7 | Reorder At: 10
+  [SKU-105] Standing Desk    | Category: Furniture  | Stock: 12 | Reorder At:  4
+  [SKU-103] Desk Lamp        | Category: Home       | Stock: 18 | Reorder At:  8
+
+=== TASK 3: RECENT ACTIVITY LOG (MAX 10) ===
+  1. ADDED: SKU-105 (Standing Desk, qty=12)
+  2. ADDED: SKU-106 (Notebook Set, qty=30)
+  3. UPDATED: SKU-101 stock 25 -> 6
+  4. REMOVED: SKU-106 (Notebook Set)
+  5. UPDATED: SKU-102 stock 7 -> 14
+  6. UPDATED: SKU-104 stock 4 -> 9
+  7. UPDATED: SKU-103 stock 18 -> 5
+  8. UPDATED: SKU-105 stock 12 -> 11
+  9. UPDATED: SKU-101 stock 6 -> 15
+  10. UPDATED: SKU-102 stock 14 -> 6
+
+=== TASK 4: GENERIC REPOSITORY ===
+Product from Repository : [SKU-201] Webcam HD        | Category: Electronics | Stock: 20 | Reorder At:  5
+Supplier from Repository: [SUP-01] PrimeTech Supply   | Contact: orders@primetech.example
+
+=== TASK 5: AUTOBOXING & INTEGER CACHE ===
+100 == 100 (in cache)     -> true | equals() -> true
+250 == 250 (outside cache)-> false | equals() -> true
