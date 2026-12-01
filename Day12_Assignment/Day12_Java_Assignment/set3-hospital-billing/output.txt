@@ -1,0 +1,20 @@
+=== SET 3: HOSPITAL BILLING MODEL ===
+
+Bill summary:
+V001 | OUTPATIENT | Patient: Ravi     | Doctor: Dr. Kumar  | Rs. 800.00
+V002 | INPATIENT  | Patient: Priya    | Doctor: Dr. Meena  | Rs. 6000.00
+V003 | EMERGENCY  | Patient: Arun     | Doctor: Dr. Kumar  | Rs. 2000.00
+
+Overloaded calculateBill() example:
+V001 original bill: Rs. 800.00
+V001 bill after 10% discount: Rs. 720.00
+
+Department-wise monthly totals:
+General: Rs. 2950.00
+Cardiology: Rs. 15700.00
+Emergency: Rs. 6100.00
+
+Composition example:
+A Visit HAS-A Patient and HAS-A Doctor.
+A patient is not a type of visit, and a doctor is not a type
+of visit. So composition is better than inheriting those classes.

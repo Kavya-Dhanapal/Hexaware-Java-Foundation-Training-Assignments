@@ -1,0 +1,25 @@
+=== SET 1: INSURANCE POLICY HIERARCHY ===
+
+Policy premiums (one polymorphic loop):
+M001 | Motor | ACTIVE | Premium: Rs. 10000.00
+H001 | Health | ACTIVE | Premium: Rs. 3250.00
+T001 | Travel | DRAFT | Premium: Rs. 700.00
+M002 | Motor | LAPSED | Premium: Rs. 6000.00
+H002 | Health | ACTIVE | Premium: Rs. 4000.00
+T002 | Travel | ACTIVE | Premium: Rs. 1200.00
+M003 | Motor | CANCELLED | Premium: Rs. 14000.00
+HM001 | Home | ACTIVE | Premium: Rs. 20000.00
+
+Monthly collection totals by region:
+North: Rs. 41000.00
+South: Rs. 34000.00
+West: Rs. 29000.00
+
+Branch collection totals (jagged array):
+North: Rs. 11000.00
+South: Rs. 13500.00
+West: Rs. 3000.00
+
+Open/Closed Principle:
+HomePolicy was added as a new subclass. Existing Policy, MotorPolicy,
+HealthPolicy and TravelPolicy classes did not need to be modified.

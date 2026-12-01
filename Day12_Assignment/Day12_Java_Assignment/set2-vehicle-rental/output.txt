@@ -1,0 +1,29 @@
+=== SET 2: VEHICLE RENTAL SYSTEM ===
+
+Rental bill:
+Customer: Anita
+Vehicle: CAR (TN 01 AB 1234)
+Days: 3
+Rental amount: Rs. 4500.00
+Late fee for 2 days: Rs. 600.00
+
+Bike daily rate: Rs. 500.00
+Van daily rate: Rs. 2500.00
+
+Insurance:
+Car insurance: Rs. 1200.00
+Van insurance: Rs. 2000.00
+
+Abstract class vs interface:
+Vehicle is an abstract class because all vehicles share
+registration, type, daily rate and late-fee behaviour.
+Insurable is an interface because only some vehicles need
+to promise an insurance calculation.
+
+Composition vs inheritance:
+Rental HAS-A Vehicle and HAS-A Customer. A rental is not a
+kind of vehicle or customer, so composition is the right choice.
+
+Refactoring principle:
+RentalService handles rental rules and BillingService handles
+bill display. This follows the Single Responsibility Principle.
