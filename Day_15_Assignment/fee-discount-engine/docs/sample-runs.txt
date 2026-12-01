@@ -1,0 +1,18 @@
+=== TASK 1 & 2: DISCOUNT RULES & FUNCTION CHAINING ===
+Starting Fee: 1000.00
+Early Bird only (applySafely): 900.00
+andThen (EarlyBird -> Sibling -> -500): 355.00
+compose (scholarship.compose(earlyBird)): 400.00
+compose (earlyBird.compose(scholarship)): 450.00
+
+=== TASK 3: REFACTORING & OPTIONAL ===
+Student Meera Nair -> Legacy: 450.00 | Refactored (EarlyBird + Scholarship): 400.00
+Optional lookup STU-01 -> Aarav Sharma
+
+=== TASK 4: ALL FOUR METHOD REFERENCES ===
+  [Method Refs] STUDENT-ID: STU-1042 | Code=1042
+
+=== TASK 5: OPTIONAL BEST PRACTICES ===
+  [Avoid isPresent+get] Found: Meera Nair
+  [Idiomatic ifPresentOrElse] Found: Meera Nair
+  [Idiomatic map+orElse] Lookup STU-999 -> Guest Student
