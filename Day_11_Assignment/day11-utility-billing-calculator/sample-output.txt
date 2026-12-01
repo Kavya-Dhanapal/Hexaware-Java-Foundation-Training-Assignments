@@ -1,0 +1,45 @@
+Sample run (Domestic, late payment = no, online payment = yes)
+
+==================================
+      UTILITY BILLING CALCULATOR
+==================================
+Enter consumer category (domestic/commercial/industrial): domestic
+Is the payment late? (yes/no): no
+Is this an online payment? (yes/no): yes
+
+12-MONTH SAMPLE BILL STATEMENT
+Month      Units        Bill (Rs.)
+------------------------------------------
+1          80           166.60
+2          110          220.50
+3          145          306.25
+4          190          416.50
+5          210          480.20
+6          250          637.00
+7          280          754.60
+8          320          911.40
+9          360          1068.20
+10         410          1283.80
+11         450          1519.00
+12         500          1813.00
+------------------------------------------
+Yearly total: Rs. 10386.05
+
+TRY YOUR OWN METER READINGS
+Enter units consumed (enter 0 to stop).
+Enter meter reading in units: 100
+Estimated bill for 100 units: Rs. 196.00
+Enter meter reading in units: 0
+
+JAVA PRIMITIVE CASTING EXAMPLES
+Integer division (5 / 2): 2
+Correct decimal division (5 / 2.0): 2.5
+Integer overflow (Integer.MAX_VALUE + 1): -2147483648
+Using long instead: 2147483648
+double value: 125.75
+After casting to int: 125
+Correct approach for bill amount: 125.75
+
+Thank you for using the Utility Billing Calculator!
+
+Note: Your exact output depends on the category and yes/no answers you enter.
