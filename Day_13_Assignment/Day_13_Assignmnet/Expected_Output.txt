@@ -1,0 +1,39 @@
+1. CUSTOMER DUPLICATE REMOVAL
+Number of records received: 3
+Number of unique customers: 2
+Unique customer records:
+Customer{name='Asha', email='asha@gmail.com', phone='9876543210'}
+Customer{name='Ravi', email='ravi@gmail.com', phone='9123456780'}
+
+2. RECORD VERSION
+Record 1: CustomerRecord[email=asha@gmail.com]
+Record 2: CustomerRecord[email=asha@gmail.com]
+Are the records equal? true
+Record hash codes are equal? true
+
+3. STRING CLEANING
+Original email: '  KAVYA@GMAIL.COM  '
+Cleaned email: kavya@gmail.com
+First name: Kavya
+Last name: Dhanapal
+Masked phone: XXXXXX3210
+
+4. STRING IMMUTABILITY AND STRING POOL
+Original string: Hello
+After concat: Hello Java
+first == second: true
+first == third: false
+first.equals(third): true
+
+5. NOTIFIER INTERFACE
+Email sent to: asha@gmail.com
+Notification: Your customer profile was updated.
+SMS sent to: 9876543210
+Notification: Your account is active.
+Notifier supports email and SMS notifications.
+
+6. MARKER INTERFACE
+Customer can be included in an audit.
+
+7. FUNCTIONAL INTERFACE
+Processing customer: Asha
