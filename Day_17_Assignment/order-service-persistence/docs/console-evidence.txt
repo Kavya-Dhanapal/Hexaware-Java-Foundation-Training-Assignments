@@ -1,0 +1,47 @@
+=== TASK 1: ORDER DAO CRUD OPERATIONS ===
+Created Order ID: 1
+Found Order     : Order[orderId=1, customerName=Ananya Rao, productId=1, quantity=2, totalAmount=150.0, status=PLACED]
+Updated Status  : true
+All Orders Count: 1
+
+=== TASK 2: STORED PROCEDURE & ROLLBACK ===
+  [COMMIT] Order placed successfully. ID=2
+  [ROLLBACK] Transaction rolled back for Divya Nair -> Reason: Insufficient stock for requested quantity
+  Verified: Insufficient stock order was rejected and rolled back.
+
+=== TASK 3: SQL INJECTION DEMO VS PREVENTION ===
+Malicious input: ' OR '1'='1
+  Unsafe Statement rows returned       : 2 (VULNERABLE: dumped all orders!)
+  Safe PreparedStatement rows returned : 0 (SAFE: treated input as literal text)
+
+=== TASK 4: VW_ORDER_SUMMARY VIEW RECORDS ===
+  OrderSummary[orderId=1, customerName=Ananya Rao, productName=Mechanical Keyboard, quantity=2, totalAmount=150.0, status=SHIPPED]
+  OrderSummary[orderId=2, customerName=Karthik Menon, productName=Wireless Mouse, quantity=3, totalAmount=105.0, status=PLACED]
+
+Cleaned up Task 1 test order (1): true
+
+=== TASK 5: CONCURRENT ORDER PLACEMENT (20 ORDERS) ===
+Placing 10 orders via FixedThreadPool(4):
+  [COMMIT] Order placed successfully. ID=3
+  [COMMIT] Order placed successfully. ID=4
+  [COMMIT] Order placed successfully. ID=5
+  [COMMIT] Order placed successfully. ID=6
+  [COMMIT] Order placed successfully. ID=7
+  [COMMIT] Order placed successfully. ID=8
+  [COMMIT] Order placed successfully. ID=9
+  [COMMIT] Order placed successfully. ID=10
+  [COMMIT] Order placed successfully. ID=11
+  [COMMIT] Order placed successfully. ID=12
+  Completed batch successfully: 10/10 orders placed.
+Placing 10 orders via VirtualThreadPerTaskExecutor:
+  [COMMIT] Order placed successfully. ID=13
+  [COMMIT] Order placed successfully. ID=14
+  [COMMIT] Order placed successfully. ID=15
+  [COMMIT] Order placed successfully. ID=16
+  [COMMIT] Order placed successfully. ID=17
+  [COMMIT] Order placed successfully. ID=18
+  [COMMIT] Order placed successfully. ID=19
+  [COMMIT] Order placed successfully. ID=20
+  [COMMIT] Order placed successfully. ID=21
+  [COMMIT] Order placed successfully. ID=22
+  Completed batch successfully: 10/10 orders placed.
