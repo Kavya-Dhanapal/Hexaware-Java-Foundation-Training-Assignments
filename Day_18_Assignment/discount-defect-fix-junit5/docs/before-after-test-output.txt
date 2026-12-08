@@ -1,0 +1,33 @@
+========================================================================
+1. BEFORE FIX (Reproducing the Defect against BuggyDiscountCalculator)
+========================================================================
+Running DiscountCalculatorTest#shouldNotApplyDiscountTwiceWhenCouponAndLoyaltyUsedTogether...
+
+[ERROR] Failures:
+[ERROR]   DiscountCalculatorTest.shouldNotApplyDiscountTwiceWhenCouponAndLoyaltyUsedTogether:58
+  Expected single best discount (15% -> $170.00), not stacked 25% ($150.00)
+  ==> expected: <170.0> but was: <150.0>
+
+[INFO] Tests run: 8, Failures: 1, Errors: 0, Skipped: 0
+
+Explanation:
+The test failed for the exact right reason: when cartTotal = $200.00, coupon = 10%, and
+loyalty = 15%, BuggyDiscountCalculator added 10% + 15% = 25% ($50 off -> $150.00)
+instead of applying only the single best discount of 15% ($30 off -> $170.00).
+
+========================================================================
+2. AFTER FIX (All 8 Tests Green on Fixed DiscountCalculator)
+========================================================================
+[@BeforeAll] Loading expensive promo catalog ONCE before all tests...
+  [@BeforeEach] Creating fresh DiscountCalculator instance for test
+  [@BeforeEach] Creating fresh DiscountCalculator instance for test
+  [@BeforeEach] Creating fresh DiscountCalculator instance for test
+  [@BeforeEach] Creating fresh DiscountCalculator instance for test
+  [@BeforeEach] Creating fresh DiscountCalculator instance for test
+  [@BeforeEach] Creating fresh DiscountCalculator instance for test
+  [@BeforeEach] Creating fresh DiscountCalculator instance for test
+  [@BeforeEach] Creating fresh DiscountCalculator instance for test
+[@AfterAll] Closing expensive promo catalog ONCE after all tests...
+
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
