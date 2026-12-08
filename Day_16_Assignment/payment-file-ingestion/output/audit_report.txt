@@ -1,0 +1,18 @@
+AUDIT LOG START | Header: txn_id,payment_mode,amount,status
+LINE 13 FAILED [InvalidAmountException]: Invalid numeric amount 'ABC_ERR'
+LINE 29 FAILED [InvalidAmountException]: Amount must be positive, got: -45.0
+LINE 35 FAILED [ValidationException]: Invalid transaction ID or unsupported payment mode: 'CRYPTO'
+LINE 42 FAILED [ReconciliationException]: Transaction TXN-1041 status is 'PENDING', expected 'SETTLED'
+LINE 56 FAILED [InvalidAmountException]: Invalid numeric amount 'ABC_ERR'
+LINE 80 FAILED [ValidationException]: Invalid transaction ID or unsupported payment mode: 'CRYPTO'
+LINE 87 FAILED [ReconciliationException]: Transaction TXN-1086 status is 'PENDING', expected 'SETTLED'
+LINE 93 FAILED [InvalidAmountException]: Amount must be positive, got: 0.0
+LINE 105 FAILED [ValidationException]: Expected 4 columns, found 3
+LINE 119 FAILED [InvalidAmountException]: Invalid numeric amount 'ABC_ERR'
+LINE 134 FAILED [ValidationException]: Invalid transaction ID or unsupported payment mode: 'CRYPTO'
+LINE 143 FAILED [ReconciliationException]: Transaction TXN-1142 status is 'PENDING', expected 'SETTLED'
+LINE 152 FAILED [InvalidAmountException]: Amount must be positive, got: -45.0
+LINE 175 FAILED [InvalidAmountException]: Invalid numeric amount 'ABC_ERR'
+LINE 190 FAILED [ValidationException]: Invalid transaction ID or unsupported payment mode: 'CRYPTO'
+LINE 196 FAILED [ReconciliationException]: Transaction TXN-1195 status is 'PENDING', expected 'SETTLED'
+AUDIT LOG END | Valid Rows: 184 | Failed Rows: 16

@@ -1,0 +1,25 @@
+=== 1 & 2. INGESTING 200-ROW SETTLEMENT CSV WITH TRY-WITH-RESOURCES ===
+[Resource Closed] AuditWriter closed FIRST (reverse declaration order).
+[Resource Closed] BufferedReader closed SECOND (reverse declaration order).
+
+=== 3. SUMMARY REPORT (USING JAVA STREAMS) ===
+Total Valid Rows Processed : 184
+Total Failed Rows Reported : 16
+
+Failures per Error Type:
+  - InvalidAmountException   : 7
+  - ReconciliationException  : 4
+  - ValidationException      : 5
+
+Total Settlement Amount per Payment Mode:
+  - CARD         : 23224.50
+  - NETBANKING   : 25224.50
+  - UPI          : 25030.75
+  - WALLET       : 26168.00
+
+Sample Failed Rows (First 5):
+  Line 013 | InvalidAmountException   | Invalid numeric amount 'ABC_ERR' (Cause: NumberFormatException) | Raw: TXN-1012,WALLET,ABC_ERR,SETTLED
+  Line 029 | InvalidAmountException   | Amount must be positive, got: -45.0 (Cause: None) | Raw: TXN-1028,WALLET,-45.00,SETTLED
+  Line 035 | ValidationException      | Invalid transaction ID or unsupported payment mode: 'CRYPTO' | Raw: TXN-1034,CRYPTO,458.50,SETTLED
+  Line 042 | ReconciliationException  | Transaction TXN-1041 status is 'PENDING', expected 'SETTLED' | Raw: TXN-1041,UPI,717.25,PENDING
+  Line 056 | InvalidAmountException   | Invalid numeric amount 'ABC_ERR' (Cause: NumberFormatException) | Raw: TXN-1055,NETBANKING,ABC_ERR,SETTLED
